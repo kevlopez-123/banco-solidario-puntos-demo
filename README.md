@@ -6,3 +6,17 @@ Sitio de demostración compilado (Angular 22). Funciona completo en el navegador
 - **Panel de administración:** `/admin` (usuarios de ejemplo por rol).
 
 Esta carpeta solo contiene el resultado compilado; el código fuente está en un repositorio privado.
+
+## Casos para probar
+Ingreso con el código `123456`.
+
+| Documento | Caso | Qué se ve |
+|---|---|---|
+| `1712345678` | Participante activa | Entra |
+| `1712000004` | Registro pendiente (al cargar su alta queda aprobado) | Pantalla «pendiente» |
+| `1712000003` | Pendiente con correo distinto al del Banco | Pantalla «pendiente»; en el panel sale «Correo no coincide» |
+| `1712000001` | Registro rechazado | «No pudimos validar tus datos» |
+| `1710366957` | Cuenta de baja | «Tu cuenta está inhabilitada» |
+| `1710330402` | Cuenta bloqueada | Aviso de cuenta bloqueada |
+
+Panel (`/admin`): `admin@bancosolidario.com` / `Admin#2026` → **Registro y bajas**. Los datos se guardan en tu navegador; si ya abriste la demo antes, borra los datos del sitio para ver los casos de ejemplo.

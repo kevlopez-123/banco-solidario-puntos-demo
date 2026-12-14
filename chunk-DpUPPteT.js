@@ -1,0 +1,1 @@
+function i(t,e=typeof document<`u`?document.baseURI:`http://localhost/`){return!t.startsWith(`/`)||t.startsWith(`//`)?t:new URL(t.slice(1),e).href}var n=()=>i(`/`).replace(/\/$/,``);export{n,i as t};

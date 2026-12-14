@@ -1,0 +1,1 @@
+var a=[`Enviada`,`En revisión`,`Cotizada`,`Cerrada`];function n(t){switch(t){case`Enviada`:return`warn`;case`En revisión`:return`info`;case`Cotizada`:return`ok`;default:return`muted`}}var r={Enviada:`bg-muted text-ink`,"En revisión":`bg-secondary text-secondary-foreground`,Cotizada:`bg-primary text-primary-foreground`,Cerrada:`bg-muted text-muted-foreground`};export{n,r,a as t};

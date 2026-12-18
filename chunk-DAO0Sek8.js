@@ -1,0 +1,1 @@
+import{Mt as en,g as E}from"./chunk-D6VE9Do_.js";import{j as N}from"./main-KWVIPG6X.js";function d(n,e){return N(n.pipe(en(()=>E(e))),{initialValue:e})}export{d as t};
